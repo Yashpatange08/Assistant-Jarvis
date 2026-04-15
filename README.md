@@ -1,6 +1,6 @@
 # JARVIS — Your Personal AI Assistant
-> *Just A Rather Very Intelligent System*  
-> Powered by **Anthropic Claude** • Wake phrase: **"Hey JARVIS wake up buddy"**
+> *Simple Intelligent System*  
+
 
 ---
 
